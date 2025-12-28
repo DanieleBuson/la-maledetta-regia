@@ -1,0 +1,16 @@
+[
+  { "name": "Marò come scama", "file": "scama.mp3", "category": "Musica" },
+  { "name": "Sono a cena con la femmina", "file": "femmina-scama.mp3", "category": "Musica" },
+  { "name": "Ci incontriamo in tribunale", "file": "incontriamo-tribunale.mp3", "category": "Azzurra Noemi Barbuto", "image": "azzurra.png" },
+  { "name": "Giuseppe", "file": "giuseppe.mp3", "category": "Azzurra Noemi Barbuto", "image": "azzurra.png" },
+  { "name": "Siamo il grido", "file": "grido-altissimo-feroce.mp3", "category": "Femminismo" },
+  { "name": "Giuseppe Cruciani, che è un genio", "file": "cruciani-genio.mp3", "category": "Mieli", "image": "mieli.png" },
+  { "name": "Grazie", "file": "grazie.mp3", "category": "Generale Vannacci", "image": "vannacci.png" },
+  { "name": "Grammofono", "file": "grammofono.mp3", "category": "Elenoire Ferruzzi", "image": "ferruzzi.png" },
+  { "name": "Vai affanculoooo!", "file": "vaffanculo.mp3", "category": "Elenoire Ferruzzi", "image": "ferruzzi.png" },
+  { "name": "Mirko oro uuuuh", "file": "mirko-oro-uh.mp3", "category": "Mirko Oro", "image": "mirkooro.png" },
+  { "name": "Parenzo buscettone uuuuh", "file": "parenzo-buscettone.mp3", "category": "Mirko Oro", "image": "mirkooro.png" },
+  { "name": "Buonasera a tutt*", "file": "buonasera-a-tutt.mp3", "category": "Annarita Briganti" },
+  { "name": "Wooo", "file": "woo.mp3", "category": "Er Brasiliano", "image": "brasiliano.png" }
+  
+]
